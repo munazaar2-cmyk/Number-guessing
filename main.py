@@ -18,4 +18,6 @@ while True:
     else:
         print("Correct!")
         print(f"You won in {attempts} attempts!")
+        choice = input("Do you want to play again Yes or no")
         break
+        
